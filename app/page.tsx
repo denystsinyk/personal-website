@@ -3,6 +3,7 @@ import Shelf from "./shelf";
 
 const galleryImageSizes =
   "(max-width: 650px) calc((100vw - 3.45rem) / 2), (max-width: 864px) calc((100vw - 8rem) / 4), 11.5rem";
+const emailAddress = "denystsinyk@gmail.com";
 
 export default function Home() {
   return (
@@ -24,9 +25,12 @@ export default function Home() {
             >
               resume <span aria-hidden="true">↓</span>
             </a>
-            <a href="mailto:denystsinyk@gmail.com">
-              email <span aria-hidden="true">↗</span>
-            </a>
+            <span>
+              <button type="button" data-copy-email={emailAddress} aria-label="Copy email address">
+                email
+              </button>
+              <span className="copy-email-status" role="status" />
+            </span>
           </nav>
           <button className="header-theme" data-theme-toggle aria-label="Toggle color theme">
             day / night
@@ -48,7 +52,7 @@ export default function Home() {
                 </p>
                 <p className="now">
                   <span className="k">next</span> &mdash; graduating december 2027 &middot; open to
-                  summer 2027 intern roles :)
+                  summer 2026 intern roles :)
                 </p>
               </div>
               <figure className="me">
@@ -235,7 +239,16 @@ export default function Home() {
             <ul className="contact-list">
               <li>
                 <span className="label">email</span>
-                <a href="mailto:denystsinyk@gmail.com">denystsinyk@gmail.com</a>
+                <span>
+                  <button
+                    type="button"
+                    data-copy-email={emailAddress}
+                    aria-label={`Copy ${emailAddress}`}
+                  >
+                    {emailAddress}
+                  </button>
+                  <span className="copy-email-status" role="status" />
+                </span>
               </li>
               <li>
                 <span className="label">github</span>

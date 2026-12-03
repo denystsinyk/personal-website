@@ -1,3 +1,16 @@
+document.querySelectorAll('[data-copy-email]').forEach(function (button) {
+  const status = button.nextElementSibling;
+  button.addEventListener('click', async function () {
+    status.textContent = '';
+    try {
+      await navigator.clipboard.writeText(button.dataset.copyEmail);
+      status.textContent = 'Copied!';
+    } catch {
+      status.textContent = 'Copy failed';
+    }
+  });
+});
+
 document.querySelectorAll('[data-theme-toggle]').forEach(function (button) {
   button.addEventListener('click', function () {
     document.getElementById('theme-toggle').click();

@@ -45,15 +45,29 @@ body {
   color: var(--bg);
 }
 
-a {
+a,
+[data-copy-email] {
   color: inherit;
   text-decoration: underline;
   text-decoration-color: var(--gold);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
-a:hover {
+a:hover,
+[data-copy-email]:hover {
   color: var(--gold);
+}
+[data-copy-email] {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.copy-email-status:not(:empty) {
+  margin-inline-start: 0.5em;
+  color: var(--muted);
 }
 :focus-visible {
   outline: 2px solid var(--gold);
@@ -532,11 +546,13 @@ footer {
   grid-column: 2;
   gap: 1.65rem;
 }
-.site-header nav a {
+.site-header nav a,
+.site-header nav [data-copy-email] {
   text-decoration: none;
   color: var(--muted);
 }
-.site-header nav a:hover {
+.site-header nav a:hover,
+.site-header nav [data-copy-email]:hover {
   color: var(--gold);
 }
 .header-theme {
@@ -686,7 +702,8 @@ section p {
 .contact-list .label {
   width: 5.8rem;
 }
-.contact-list a {
+.contact-list a,
+.contact-list [data-copy-email] {
   text-decoration-color: var(--blue);
 }
 .footer-controls {
@@ -813,7 +830,8 @@ section p {
   .header-theme {
     padding: 0.3rem;
   }
-  .contact-list a {
+  .contact-list a,
+  .contact-list [data-copy-email] {
     overflow-wrap: anywhere;
   }
   .contact-list li {
