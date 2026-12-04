@@ -4,9 +4,9 @@ document.querySelectorAll('[data-copy-email]').forEach(function (button) {
     status.textContent = '';
     try {
       await navigator.clipboard.writeText(button.dataset.copyEmail);
-      status.textContent = 'Copied!';
+      status.textContent = 'copied!';
     } catch {
-      status.textContent = 'Copy failed';
+      status.textContent = 'copy failed';
     }
   });
 });

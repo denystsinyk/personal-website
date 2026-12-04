@@ -123,6 +123,8 @@ body {
 /* ---------- hero ---------- */
 .hero {
   position: relative;
+  max-width: 49rem;
+  margin-inline: auto;
   padding: 3.5rem 0 0;
 }
 .hero-flex {
@@ -134,17 +136,56 @@ body {
   min-width: 16rem;
 }
 .hero h1 {
-  margin: 0 0 1.25rem;
-  line-height: 1.1;
+  margin: 0 0 1rem;
+  line-height: 1.08;
+}
+.hero-status {
+  margin: 0 0 1.35rem;
+}
+.hero-status .now b {
+  color: var(--ink);
+  font-weight: 500;
+}
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.75rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+}
+.hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  color: var(--blue);
+  text-decoration: none;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+.hero-link:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 8%, transparent);
+}
+.hero-meta {
+  color: var(--muted);
+  font-size: 0.68rem;
+  padding-left: 0.15rem;
 }
 .me {
   position: relative;
   flex: none;
-  width: 18rem;
+  width: 14.5rem;
   aspect-ratio: 4 / 5;
   margin: 0;
   overflow: hidden;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 .me img {
   position: absolute;
@@ -155,7 +196,7 @@ body {
   object-position: center;
   filter: saturate(0.88);
   border: 1px solid var(--rule);
-  border-radius: 5px;
+  border-radius: 6px;
   box-shadow: 0 0.6rem 1.8rem color-mix(in srgb, #000 24%, transparent);
 }
 .hero .lede {
@@ -576,13 +617,13 @@ footer {
   margin: 0 0 1.35rem;
 }
 .hero h1 {
-  font-size: clamp(2.7rem, 6vw, 4rem);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
   font-weight: 500;
   letter-spacing: -0.04em;
 }
 .hero-flex {
   flex-wrap: nowrap;
-  gap: 3.5rem;
+  gap: 3rem;
 }
 .hero .lede {
   font-size: 1.16rem;
@@ -590,8 +631,8 @@ footer {
   line-height: 1.75;
 }
 .now {
-  font-size: 0.68rem;
-  line-height: 1.85;
+  font-size: 0.74rem;
+  line-height: 1.8;
 }
 .shelf {
   max-width: 49rem;
@@ -770,7 +811,7 @@ section p {
     min-width: 0;
   }
   .me {
-    width: min(18rem, 100%);
+    width: min(14.5rem, 100%);
     margin-top: 0;
   }
   .hero h1 {
@@ -785,7 +826,7 @@ section p {
     font-size: 1.02rem;
   }
   .now {
-    font-size: 0.61rem;
+    font-size: 0.68rem;
   }
   .divider {
     margin: 1.25rem -0.4rem 2.5rem;

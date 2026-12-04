@@ -41,25 +41,39 @@ export default function Home() {
             <div className="hero-flex">
               <div className="hero-text">
                 <h1>Denys Tsinyk</h1>
-                <p className="lede">
-                  I’m a CS major at Pitt and enjoy building cool things, both physical and
-                  software-based. When I’m not building something, I’m usually playing video games
-                  or doing something that gets me far away from my laptop.
-                </p>
-                <p className="now">
-                  <span className="k">summer ’26</span> &mdash; Trust &amp; Safety @{" "}
-                  <b>Character.AI</b>
-                </p>
-                <p className="now">
-                  <span className="k">next</span> &mdash; graduating december 2027 &middot; open to
-                  summer 2026 intern roles :)
-                </p>
+                <div className="hero-status">
+                  <p className="now">
+                    Trust and Safety @ <b>Character.AI</b> &middot; CS @ Pitt
+                  </p>
+                  <p className="now">
+                    prev @ <b>NFL</b>, <b>MedPath</b>, <b>Pitt TA</b>, <b>SteelHacks</b>
+                  </p>
+                </div>
+                <div className="hero-links">
+                  <a
+                    className="hero-link"
+                    href="https://github.com/denystsinyk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    github <span aria-hidden="true">&#8599;</span>
+                  </a>
+                  <a
+                    className="hero-link"
+                    href="https://www.linkedin.com/in/denystsinyk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    linkedin <span aria-hidden="true">&#8599;</span>
+                  </a>
+                  <span className="hero-meta">graduating dec ’27</span>
+                </div>
               </div>
               <figure className="me">
                 <img
                   src="./assets/denystsinyk-portrait.webp"
                   srcSet="./assets/denystsinyk-portrait-576.webp 576w, ./assets/denystsinyk-portrait.webp 864w"
-                  sizes="(max-width: 331px) calc(100vw - 2.7rem), 18rem"
+                  sizes="(max-width: 331px) calc(100vw - 2.7rem), 14.5rem"
                   fetchPriority="high"
                   alt="Denys at SteelHacks"
                   width="864"
@@ -75,7 +89,7 @@ export default function Home() {
             <h2>About</h2>
 
             <p>
-              CS major at the University of Pittsburgh. I TA and peer tutor for Data Structures
+              I am a CS major at the University of Pittsburgh. I TA and peer tutor for Data Structures
               &amp; Algorithms, and I am a 2x Executive Director of{" "}
               <a href="https://steelhacks.org/" target="_blank" rel="noopener noreferrer">
                 SteelHacks
@@ -88,7 +102,7 @@ export default function Home() {
             </p>
 
             <p>
-              I grew up loving technology, started coding in high school, and eventually followed
+              I grew up loving tech, started coding in high school, and eventually followed
               that interest into computer science in college. Since then, I have especially enjoyed
               working in security and safety, including work at the{" "}
               <a href="https://www.nfl.com/" target="_blank" rel="noopener noreferrer">
