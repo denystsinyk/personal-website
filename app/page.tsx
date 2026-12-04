@@ -58,6 +58,9 @@ export default function Home() {
                   >
                     github <span aria-hidden="true">&#8599;</span>
                   </a>
+                  <span className="hero-sep" aria-hidden="true">
+                    &middot;
+                  </span>
                   <a
                     className="hero-link"
                     href="https://www.linkedin.com/in/denystsinyk"
@@ -66,6 +69,9 @@ export default function Home() {
                   >
                     linkedin <span aria-hidden="true">&#8599;</span>
                   </a>
+                  <span className="hero-sep" aria-hidden="true">
+                    &middot;
+                  </span>
                   <span className="hero-meta">graduating dec ’27</span>
                 </div>
               </div>
@@ -183,7 +189,6 @@ export default function Home() {
             <article className="job">
               <div className="job-head">
                 <h3>Character.AI</h3>
-                <span className="leader"></span>
                 <span className="dates">Summer 2026 - present</span>
               </div>
               <p className="role">Software Engineer Intern | Trust &amp; Safety</p>
@@ -193,7 +198,6 @@ export default function Home() {
             <article className="job">
               <div className="job-head">
                 <h3>National Football League</h3>
-                <span className="leader"></span>
                 <span className="dates">Summer 2025</span>
               </div>
               <p className="role">Software Engineer Intern | InfoSec</p>
@@ -203,7 +207,6 @@ export default function Home() {
             <article className="job">
               <div className="job-head">
                 <h3>MedPath</h3>
-                <span className="leader"></span>
                 <span className="dates">Spring 2025</span>
               </div>
               <p className="role">Software Engineer Intern</p>
@@ -213,7 +216,6 @@ export default function Home() {
             <article className="job">
               <div className="job-head">
                 <h3>University of Pittsburgh</h3>
-                <span className="leader"></span>
                 <span className="dates">Fall 2025 - present</span>
               </div>
               <p className="role">Teaching Assistant</p>

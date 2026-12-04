@@ -149,34 +149,31 @@ body {
 .hero-links {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem 0.75rem;
+  align-items: baseline;
+  gap: 0.45rem 0.65rem;
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
 }
 .hero-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.45rem 0.7rem;
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-  color: var(--blue);
-  text-decoration: none;
-  transition:
-    border-color 140ms ease,
-    background-color 140ms ease,
-    color 140ms ease;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 140ms ease;
+}
+.hero-link span {
+  color: var(--gold);
 }
 .hero-link:hover {
-  border-color: var(--gold);
   color: var(--gold);
-  background: color-mix(in srgb, var(--gold) 8%, transparent);
+}
+.hero-sep {
+  color: var(--muted);
 }
 .hero-meta {
   color: var(--muted);
-  font-size: 0.68rem;
-  padding-left: 0.15rem;
+  font-size: 0.7rem;
 }
 .me {
   position: relative;
@@ -507,16 +504,11 @@ section p {
 .job-head {
   display: flex;
   align-items: baseline;
+  justify-content: space-between;
   gap: 0.75rem;
 }
 .job-head h3 {
   margin: 0;
-}
-.job-head .leader {
-  flex: 1;
-  min-width: 2rem;
-  border-bottom: 1px dotted var(--rule);
-  transform: translateY(-4px);
 }
 .job-head .dates {
   font-family: var(--mono);
@@ -654,6 +646,10 @@ section h2::after {
   background: var(--rule);
   flex: 1;
   margin-left: 0.6rem;
+  transition: background-color 180ms ease;
+}
+section:hover h2::after {
+  background: color-mix(in srgb, var(--gold) 35%, var(--rule));
 }
 section p {
   max-width: 49rem;
@@ -662,14 +658,21 @@ section p {
   line-height: 1.85;
 }
 .job {
-  padding: 1.2rem 0;
+  margin-inline: -0.75rem;
+  padding: 1.15rem 0.75rem;
   border-bottom: 1px solid var(--rule);
-}
-.job:first-of-type {
-  padding-top: 0;
+  border-radius: 5px;
+  transition: background-color 160ms ease, border-color 160ms ease;
 }
 .job:last-child {
   border-bottom: 0;
+}
+.job:hover {
+  background: color-mix(in srgb, var(--ink) 4.5%, transparent);
+  border-bottom-color: transparent;
+}
+.job:hover .job-head .dates {
+  color: var(--ink);
 }
 .job .role {
   font-size: 0.92rem;
@@ -681,13 +684,24 @@ section p {
 .job-head h3 {
   font-weight: 500;
   font-size: 1.1rem;
+  transition: color 160ms ease;
+}
+.job:hover .job-head h3 {
+  color: var(--gold);
 }
 .project-card {
   display: flex;
   gap: 1.25rem;
-  padding: 1.5rem 0;
+  margin-inline: -0.75rem;
+  padding: 1.35rem 0.75rem;
   text-decoration: none;
   border-bottom: 1px solid var(--rule);
+  border-radius: 5px;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+.project-card:hover {
+  background: color-mix(in srgb, var(--ink) 4.5%, transparent);
+  border-bottom-color: transparent;
 }
 .project-number {
   font: 0.65rem var(--mono);
@@ -837,9 +851,6 @@ section p {
   }
   .job-head .dates {
     font-size: 0.62rem;
-  }
-  .job-head .leader {
-    min-width: 0.5rem;
   }
   .contact-list {
     font-size: 0.68rem;
