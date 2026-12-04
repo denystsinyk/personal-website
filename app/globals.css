@@ -236,7 +236,7 @@ body {
   padding: 0;
   border: 0;
   background: transparent;
-  cursor: help;
+  cursor: default;
 }
 .shelf-item-trigger:focus-visible {
   /* The silhouette stroke below supplies the visible focus indicator. */
